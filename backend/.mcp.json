@@ -1,0 +1,12 @@
+{
+    "mcpServers": {
+        "encore-mcp": {
+            "args": [
+                "mcp",
+                "run",
+                "--app=rag-playground-5ds2"
+            ],
+            "command": "encore"
+        }
+    }
+}

@@ -1,0 +1,16 @@
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/.env*.local
+
+# Backend
+backend/.encore/
+backend/encore.gen/
+
+# Secrets
+*.secrets.local.cue
+.env
+.env.local
+
+# OS
+.DS_Store
